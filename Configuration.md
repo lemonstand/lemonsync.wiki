@@ -1,0 +1,90 @@
+You need to create a configuration file, which can be named anything you like, for example `config.cfg`. See below for an example which can be copied. Just be sure to change the values `api_key`, `api_access`, 
+`watch_dir` and `store_host`. In order to obtain your `api_key` and `api_access` token, you will need to login to your store backend, and under the `Settings` tab is a section named `API`, where you can 
+generate a private API key for `LemonSync`.
+
+```
+[api]
+api_host = https://api.lemonstand.com
+api_key = YOUR_API_KEY
+api_access = YOUR_API_TOKEN
+
+[dir]
+watch_dir = /path/to/your/local/theme/
+file_patterns = [ "*" ]
+ignore_patterns = [ '*.tmp', '*/.git*' ]
+
+[store]
+store_host = YOUR_STORE.lemonstand.com  
+```
+
+###Settings
+
+* `api_host` [required]
+   > The `URI` to LemonStand `API`
+
+* `api_key` [required]
+  > Your `api_key` can only be obtained though the backend [LemonStand](https://lemonstand.com) interface for your store. 
+
+* `api_access` [required]
+  > Your `api_access` token is available in the backend of your store.
+
+* `watch_dir` [required]
+  > This is the directory that `LemonSync` will listen to changes on. 
+
+* `file_patterns` [optional]
+  > By default, `LemonSync` will listen to changes on all files, that are not specified in the `ignore_patterns` setting. Patterns are matched based on Unix style "globbing". Values need to be comma separated, and enclosed in square brackets.
+
+
+   **Examples**
+
+   - Watch for changes only to `.js` and `.css` files.
+
+      ```
+      file_patterns = [ "*.js", "*.css" ]
+      ```
+
+   - Watch for changes in specific directories. 
+
+      ```
+       file_patterns = [ "*/pages/*", "*/resources/*" ]
+      ```
+      This will match against all directories named `pages` and `resources` in your `watch_dir`. To watch on the root level `pages` and `resources` directories only, you need to specify the full path to the directories.
+
+      ```
+      file_patterns = [ "/full/path/to/pages/*", "/full/path/to/resources/*" ]
+      ```
+
+   - Watch for changes to specific files in directories.
+
+      ```
+      file_patterns = [ "*/pages/*.js", "*/resources/*.css" ]
+      ```
+
+* `ignore_patterns` [optional]
+  > By default, `LemonSync` will ignore any `.tmp` and `git/` files. Patterns are matched based on Unix style "globbing". Values need to be comma separated, and enclosed in square brackets.
+
+   - Ignore a specific file. This will ignore all occurrences of `file.ext` in any sub-directory.
+
+      ```
+      ignore_patterns = [ "*/file.ext" ]
+      ```
+
+      To match a file in a specific directory, the full path needs to be specified.
+
+      ```
+      ignore_patterns = [ "/full/path/to/file.ext" ]
+      ```
+   - Ignore directories.
+
+      ```
+      ignore_patterns = [ "*/directory/*" ]
+      ```
+
+      To match a specific directory you need to specify the full path.
+
+      ```
+      ignore_patterns = [ "/full/path/to/directory/*" ]
+      ```
+
+* `store_host` [required]
+  > The host name of your store.

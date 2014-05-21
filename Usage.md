@@ -20,3 +20,39 @@ $ lemonsync --config=path/to/your/config.cfg --reset=remote
 This will completely replace the contents of your remote theme with the content in `watch_dir`, set in `path/to/your/config.cfg`.
 
 **This is an advanced feature and should be used with caution! If not careful, you could end up deleting your entire remote theme!** 
+
+## Getting Started
+
+To get started using LemonSync, you should download the theme you will be editing from your LemonStand store. This can be down through the backend export option found at `/backend/cms/theme`. Once you have
+your theme unzipped on your local machine, you can set the full path to the theme folder as your `watch_dir` directory in your configuration.
+
+### Caching
+
+By default, LemonStand caches all CMS objects (pages, partials, etc.). In order to use `LemonSync`, you will want to temporarily disable caching.
+
+1. Log into your store as the administrator.
+2. Navigate to `/backend/cms/settings` and select **Disable CMS cache
+   for backend users**.
+
+With this enabled, the cache will be skipped when a user is logged in to the backend, allowing you to always see the current versions of pages. **Note:** Caching will remain disabled only while the administrator is
+logged in. Once logged out, caching will resume regardless of whether or not the CMS cache has been disabled.
+
+### Pages
+
+Any new pages that you add are automatically registered with LemonStand when uploaded. You can set properties on the page such as the `url` and `name` of the page, by adding a header to the top of the page. See below for an example.
+
+```
+---
+template: inner
+protocol: all
+published: true
+name: About
+url: /about
+---
+```
+
+Pages also need to be named following a specific structure. The filename must begin with `page-` and end with `.htm`. Pages without this format will be ignored by your LemonStand store. See below for an example.
+
+```
+page-contact.htm
+```

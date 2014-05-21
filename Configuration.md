@@ -11,11 +11,13 @@ api_access = YOUR_API_TOKEN
 [dir]
 watch_dir = /path/to/your/local/theme/
 file_patterns = [ "*" ]
-ignore_patterns = [ "*.tmp", "*/.git*" ]
+ignore_patterns = [ "*.tmp", "*.TMP", "*/.git*" ]
 
 [store]
 store_host = YOUR_STORE.lemonstand.com  
 ```
+
+It is a good idea to add `.tmp` files to your list of ignored files because of the way some text editors work. [Sublime Text](http://www.sublimetext.com/) (Linux) and [Vim](http://www.vim.org/), for example, will create backup files (`*.tmp`) and then swap them in to replace the files you are editing on the disk. On Windows, these files usually end with the extension `.TMP`. 
 
 ###Settings
 

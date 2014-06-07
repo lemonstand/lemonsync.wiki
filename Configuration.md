@@ -1,4 +1,6 @@
-You need to create a configuration file, which can be named anything you like, for example `config.cfg`. See below for an example which can be copied. Just be sure to change the values `api_key`, `api_access`, 
+You need to create a configuration file, which can be named anything you like. However, naming the config file `lemonsync.cfg` (the default config name) will allow you to start LemonSync each time without defining the config file to look at. 
+
+See below for an example which can be copied. Just be sure to change the values `api_key`, `api_access`, 
 `watch_dir` and `store_host`. In order to obtain your `api_key` and `api_access` token, you will need to login to your store backend, and under the `Settings` tab is a section named `API`, where you can 
 generate a private API key for `LemonSync`.
 

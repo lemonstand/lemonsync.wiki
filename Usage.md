@@ -4,6 +4,12 @@ Once installed, you can run `LemonSync` from the command line. To stop the progr
 $ lemonsync --config=path/to/your/config.cfg   
 ```
 
+If you named your config file `lemonsync.cfg`, the default config file name, you can optionally omit the --config flag from the command.
+
+```
+$ lemonsync
+```
+
 If you need to reset your theme you can pass the `--reset` argument to `LemonSync`. There are two
 options for this argument, `local` and `remote`.
 

@@ -1,6 +1,6 @@
 The recommended way to install LemonSync is in a [virtualenv](http://virtualenv.readthedocs.org/en/latest/) using [pip](http://pip.readthedocs.org/en/latest/).
 
-You must have python `2.7` for `LemonSync` to function. If you have pip already installed on your system you can run the following command to install `LemonSync`:
+You must have python `2.7.x` installed for `LemonSync` to function. If you have pip already installed on your system you can run the following command to install `LemonSync`:
 
 ```
 $ [sudo] pip install lemonsync   

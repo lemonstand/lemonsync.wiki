@@ -13,7 +13,7 @@ api_access = YOUR_API_TOKEN
 [dir]
 watch_dir = /path/to/your/local/theme/
 file_patterns = [ "*" ]
-ignore_patterns = [ "*.tmp", "*.TMP", "*/.git*" ]
+ignore_patterns = [ "*.tmp", "*.TMP", "*/.git*", "*.DS_STORE" ]
 
 [store]
 store_host = YOUR_STORE.lemonstand.com  

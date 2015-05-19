@@ -6,7 +6,7 @@ generate a private API key for `LemonSync`.
 
 ```
 [api]
-api_host = https://api.lemonstand.com
+api_host = https://YOUR_STORE.lemonstand.com
 api_key = YOUR_API_KEY
 api_access = YOUR_API_TOKEN
 

@@ -24,7 +24,7 @@ It is a good idea to add `.tmp` files to your list of ignored files because of t
 ###Settings
 
 * `api_host` [required]
-   > The `URI` to LemonStand `API`
+   > Your lemonstand domain, eg. `https://YOUR_STORE.lemonstand.com`
 
 * `api_key` [required]
   > Your `api_key` can only be obtained though the backend [LemonStand](https://lemonstand.com) interface for your store. 

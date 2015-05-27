@@ -1,3 +1,5 @@
+**As of `Version 0.1.18` of Lemonsync now uses the "Editing" theme in LemonStand, not the "Active" theme.**
+
 You need to create a configuration file, which can be named anything you like. However, naming the config file `lemonsync.cfg` (the default config name) will allow you to start LemonSync each time without defining the config file to look at. 
 
 See below for an example which can be copied. Just be sure to change the values `api_key`, `api_access`, 

@@ -1,3 +1,5 @@
+**Version 1.8 of Lemonsync now uses the "Editing" theme in LemonStand by default, not the "Active" theme.**
+
 Once installed, you can run `LemonSync` from the command line. To stop the program type `Ctrl-C`.
 
 ```

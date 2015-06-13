@@ -1,2 +1,3 @@
-**Call Us:** 1-855-332-0555  
+For support:
+
 **Email:** support@lemonstand.com

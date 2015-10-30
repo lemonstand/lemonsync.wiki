@@ -64,3 +64,20 @@ Pages also need to be named following a specific structure. The filename must be
 ```
 page-contact.htm
 ```
+
+### Templates
+
+Similar to pages, you can set the properties on a template by adding a header to the of the template. See below for example.
+
+```
+---
+content_type: ‘application/xml; charset=utf-8'
+description: 'Used for XML sitemap'
+---
+```
+
+Templates do not require the `page-` prefix, but end with `.htm`. See below for example.
+
+```
+sitemap.htm
+```

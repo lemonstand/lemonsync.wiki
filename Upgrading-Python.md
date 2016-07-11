@@ -31,5 +31,5 @@ $ sudo python setup.py install
 2. If you used Pip, python's package manager, you should upgrade LemonSync:
    ```
 [sudo] pip uninstall lemonsync
-[sudo] pip install lemonsync --upgrade
+[sudo] pip install lemonsync
 ```

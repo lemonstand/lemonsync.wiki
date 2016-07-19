@@ -21,6 +21,12 @@ ignore_patterns = [ "*.tmp", "*.TMP", "*/.git*", "*.DS_STORE", "*/node_modules/*
 store_host = YOUR_STORE.lemonstand.com
 ```
 
+**API Key/Token**
+
+When you create a new API token/key only the user that created the API key decides which theme they will be "editing". It is user-specific, so take note and label the API keys you create. LemonSync will always edit the theme that the user who created the API token has set to "editing".
+
+**Ignore File Patterns**
+
 It is a good idea to add `.tmp` files to your list of ignored files because of the way some text editors work. [Sublime Text](http://www.sublimetext.com/) (Linux) and [Vim](http://www.vim.org/), for example, will create backup files (`*.tmp`) and then swap them in to replace the files you are editing on the disk. On Windows, these files usually end with the extension `.TMP`. If you're using any node packages in your project, please add the `node_modules` folder to the ignore list as well.
 
 ###Settings

@@ -38,7 +38,7 @@ $ ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future python 
 For more information on this clang issue, please see this [stack overflow](http://stackoverflow.com/questions/22313407/clang-error-unknown-argument-mno-fused-madd-python-package-installation-fa#comment34219420_22322645) question, or this [watchdog](https://github.com/gorakhargosh/watchdog/issues/224) issue.
 
 
-If you're having problems installing LemonSync using the method above: we also provide a prebuilt executable (OS X/macOS-only for now).
+**If you're having problems installing LemonSync using the method above: we also provide a prebuilt executable (OS X/macOS-only for now).**
 
 1. Download the [file](https://github.com/lemonstand/lemonsync/raw/lemonsync-binary/lemonsync) (~6MB).
 2. Copy the `lemonsync` file to the `/usr/local/bin/` folder. You can open the folder in Finder by clicking Go > Go To Folder and entering `/usr/local/bin/` in the dialog.

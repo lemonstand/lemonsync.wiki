@@ -39,7 +39,7 @@ $ ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future python 
 
 For more information on this clang issue, please see this [stack overflow](http://stackoverflow.com/questions/22313407/clang-error-unknown-argument-mno-fused-madd-python-package-installation-fa#comment34219420_22322645) question, or this [watchdog](https://github.com/gorakhargosh/watchdog/issues/224) issue.
 
-### Prebuilt binary
+### Prebuilt executable
 
 If you're having problems installing LemonSync using [the method above](#build-from-source): we also provide a prebuilt executable (OS X/macOS-only for now).
 

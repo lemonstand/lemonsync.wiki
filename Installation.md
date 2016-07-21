@@ -40,6 +40,6 @@ For more information on this clang issue, please see this [stack overflow](http:
 
 **If you're having problems installing LemonSync using the method above: we also provide a prebuilt executable (OS X/macOS-only for now).**
 
-1. Download the [file](https://github.com/lemonstand/lemonsync/raw/lemonsync-binary/lemonsync) (~6MB).
-2. Copy the `lemonsync` file to the `/usr/local/bin/` folder. You can open the folder in Finder by clicking Go > Go To Folder and entering `/usr/local/bin/` in the dialog.
+1. [Download](https://github.com/lemonstand/lemonsync/raw/lemonsync-binary/lemonsync) the `lemonsync` file (~6MB).
+2. Copy the `lemonsync` file to the `/usr/local/bin/` folder. You can open the folder in the Finder app by clicking Go > Go to Folder and entering `/usr/local/bin/` in the dialog.
 3. Make the `lemonsync` file executable by entering the following command in Terminal: `chmod a+x /usr/local/bin/lemonsync`

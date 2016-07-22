@@ -1,5 +1,5 @@
 
-If you're having problems installing LemonSync using [the method above](#build-from-source): we also provide a prebuilt executable (OS X).
+We also provide a prebuilt executable (OS X) if you're having problems installing LemonSync PIP (and installing from source isn't possible).
 
 1. [Download](https://github.com/lemonstand/lemonsync/raw/lemonsync-binary/lemonsync) the `lemonsync` file (~6MB) to your Downloads folder
 2. Copy the `lemonsync` file to the `/usr/local/bin/` folder. You can open the folder in the Finder app by clicking Go > Go to Folder and entering `/usr/local/bin/` in the dialog. Alternatively you can use the Terminal app to copy the file: `cp ~/Downloads/lemonsync /usr/local/bin/`

@@ -1,4 +1,4 @@
-* [[Build executable]]
+* [[Prebuilt executable]]
 * [[Prebuilt executable]]
 
 

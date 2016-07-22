@@ -1,4 +1,4 @@
-* [Prebuilt executable]
+* [[Prebuilt executable]]
 
 ### Build from source
 

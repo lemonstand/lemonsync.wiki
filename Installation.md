@@ -1,4 +1,7 @@
-* [[Prebuilt executable]]
-* [[Prebuilt executable]]
 
+
+## Other installation options
+
+* [[Build from source]]
+* [[Prebuilt executable]]
 

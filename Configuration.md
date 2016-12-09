@@ -33,7 +33,7 @@ Examples:
 ## API key and token
 
 - `api_key` is the _Public Key_ portion of your LemonStand API key
-- `api_access_ is the _API Token_ portion of your LemonStand API key 
+- `api_access` is the _API Token_ portion of your LemonStand API key 
 
 **Note: LemonSync will only modify the theme marked as the _editing theme_ for the user who owns this API key. You can put a theme into _editing_ mode by using the theme settings in the LemonStand backend.**
 

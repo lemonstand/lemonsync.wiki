@@ -37,11 +37,6 @@ Examples:
 
 **Note: LemonSync will only modify the theme marked as the _editing theme_ for the user who owns this API key. You can put a theme into _editing_ mode by using the theme settings in the LemonStand backend.**
 
-
-## Ignored File Patterns
-
-It is a good idea to add `.tmp` files to your list of ignored files because of the way some text editors work. [Sublime Text](http://www.sublimetext.com/) (Linux) and [Vim](http://www.vim.org/), for example, will create backup files (`*.tmp`) and then swap them in to replace the files you are editing on the disk. On Windows, these files usually end with the extension `.TMP`. If you're using any node packages in your project, please add the `node_modules` folder to the ignore list as well.
-
 ### Settings
 
 * `api_host` [required]

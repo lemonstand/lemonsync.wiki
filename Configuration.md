@@ -21,7 +21,9 @@ ignore_patterns = [ "*.tmp", "*.TMP", "*/.git*", "*.DS_Store", "*/node_modules/*
 store_host = YOUR_STORE.lemonstand.com
 ```
 
-## API Host
+## Notes
+
+### API Host
 
 - `api_host` is the full URL of your store
 
@@ -30,14 +32,18 @@ Examples:
 1. `https://my-curios-shop.lemonstand.com` - if your store name is _my-curios-shop_ and does not use a custom domain.
 2. `https://my-curios-shop.ca` - if you have a custom domain and have SSL configured.
 
-## API key and token
+### API key and token
 
 - `api_key` is the _Public Key_ portion of your LemonStand API key
 - `api_access` is the _API Token_ portion of your LemonStand API key 
 
 **Note: LemonSync will only modify the theme marked as the _editing theme_ for the user who owns this API key. You can put a theme into _editing_ mode by using the theme settings in the LemonStand backend.**
 
-### Settings
+### Watch Dir
+
+The `watch_dir` should point to your local theme folder, which should have the `theme.yaml` file in it.
+
+### All Settings
 
 * `api_host` [required]
    > Your full LemonStand domain

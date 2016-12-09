@@ -9,7 +9,7 @@ generate a private API key for `LemonSync`.
 ```
 [api]
 api_host = https://YOUR_STORE.lemonstand.com
-api_key = YOUR_API_KEY
+api_key = YOUR_PUBLIC_API_KEY
 api_access = YOUR_API_TOKEN
 
 [dir]
@@ -21,33 +21,46 @@ ignore_patterns = [ "*.tmp", "*.TMP", "*/.git*", "*.DS_Store", "*/node_modules/*
 store_host = YOUR_STORE.lemonstand.com
 ```
 
-**API Key/Token**
+## API Host
 
-When you create a new API token/key only the user that created the API key decides which theme they will be "editing". It is user-specific, so take note and label the API keys you create. LemonSync will always edit the theme that the user who created the API token has set to "editing".
+- `api_host` is the full URL of your store
 
-**Ignore File Patterns**
+Examples:
+
+1. `https://my-curios-shop.lemonstand.com` - if your store name is _my-curios-shop_ and does not use a custom domain.
+2. `https://my-curios-shop.ca` - if you have a custom domain and have SSL configured.
+
+## API key and token
+
+- `api_key` is the _Public Key_ portion of your LemonStand API key
+- `api_access_ is the _API Token_ portion of your LemonStand API key 
+
+Note: LemonSync will only modify the theme marked as the _editing theme_ for the user who owns this API key. You can put a theme into _editing_ mode by using the theme settings in the LemonStand backend.
+
+
+## Ignored File Patterns
 
 It is a good idea to add `.tmp` files to your list of ignored files because of the way some text editors work. [Sublime Text](http://www.sublimetext.com/) (Linux) and [Vim](http://www.vim.org/), for example, will create backup files (`*.tmp`) and then swap them in to replace the files you are editing on the disk. On Windows, these files usually end with the extension `.TMP`. If you're using any node packages in your project, please add the `node_modules` folder to the ignore list as well.
 
-###Settings
+### Settings
 
 * `api_host` [required]
-   > Your lemonstand domain, eg. `https://YOUR_STORE.lemonstand.com`
+   > Your full LemonStand domain
 
 * `api_key` [required]
-  > Your `api_key` can only be obtained though the backend [LemonStand](https://lemonstand.com) interface for your store. 
+  > The  _Public Key_ of your LemonStand API key (created in your store administration panel)
 
 * `api_access` [required]
-  > Your `api_access` token is available in the backend of your store.
+  > The _API Token_ of your LemonStand API key (also available in your store administration panel)
 
 * `watch_dir` [required]
   > This is the directory that `LemonSync` will listen to changes on. 
 
 * `file_patterns` [optional]
-  > By default, `LemonSync` will listen to changes on all files, that are not specified in the `ignore_patterns` setting. Patterns are matched based on Unix style "globbing". Values need to be comma separated, and enclosed in square brackets.
+  > By default, `LemonSync` will listen to changes on all files, that are not specified in the `ignore_patterns` setting. Values need to be comma separated, and enclosed in square brackets.
 
 
-   **Examples**
+#### Examples
 
    - Watch for changes only to `.js` and `.css` files.
 

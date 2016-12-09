@@ -43,7 +43,7 @@ Examples:
 
 The `watch_dir` should point to your local theme folder, which should have the `theme.yaml` file in it.
 
-### All Settings
+## All Settings
 
 * `api_host` [required]
    > Your full LemonStand domain

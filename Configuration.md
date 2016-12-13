@@ -6,7 +6,7 @@ There are a few steps to successfully configure your LemonSync environment:
 2. Generate an API token for LemonSync to securely connect to your stores
 3. Setup a configuration file locally to tie everything together
 
-### Download Store Theme
+## Download Store Theme
 _In order to work on our theme locally, we need to have our theme available locally._
 
 * Go to your stores admin page
@@ -32,7 +32,7 @@ _In order to work on our theme locally, we need to have our theme available loca
   - The `theme.yaml` is important for lemonsync. Your local theme must have this file.
   - `lemonstand.cfg` is the config file used by lemonsync. In it you will define which theme to sync.
 
-### Generate API Token
+## Generate API Token
 
 _In order to establish a secure connection with your LemonStand Store, API key credentials provided by your Store must be added to your `lemonstand.cfg` configuration file. The following will show you how to generate an API key for your store._
 
@@ -43,7 +43,7 @@ _In order to establish a secure connection with your LemonStand Store, API key c
 
 ![Generate a new API key here](https://s3.amazonaws.com/ls-docs/lemonsync_api_key.png)
 
-### Setup Configuration File
+## Setup Configuration File
 * Create a file called `lemonsync.cfg` in your `lemonstand_projects` folder.
 * Open the file in your favorite text editor.
 * Copy the following contents into `lemonsync.cfg`

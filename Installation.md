@@ -1,16 +1,35 @@
-The recommended way to install LemonSync is using [pip](http://pip.readthedocs.org/en/latest/). You may also want to install it in a [virtualenv](http://virtualenv.readthedocs.org/en/latest/), which allows you to control the environment with better granularity.
+## Installation
 
-* You must have python `2.7.x` installed for `LemonSync` to function.
-* You must have Xcode, or the [Command Line Tools subsection](http://osxdaily.com/2014/02/12/install-command-line-tools-mac-os-x/) of Xcode to compile and install packages from their source code.
+_LemonSync is a command-line python application. We recommend using [VirtualEnv](https://virtualenv.pypa.io/en/stable/) in combination with [pip](https://pip.pypa.io/en/stable/)._
 
-If you have pip already installed on your system you can run the following command to install `LemonSync`:
+### Install Dependencies
+  * Install [pip](https://pip.pypa.io/en/stable/installing/)
+  * Install [VirtualEnv](https://virtualenv.pypa.io/en/stable/installation/)
 
+### Setup Environment
+* Open a terminal/cmd instance
+* Change directories to where you will keep your project(s)
+* Create a python Virtual Environment:
+  ```
+  $ virtualenv lemonstand_projects
+  ```
+  - `lemonstand_projects` can be any name;
+  - `lemonstand_projects` will be a folder, containing several subfolders which will contain a unique python instance.
+
+### Install `LemonSync`
 ```
-$ [sudo] pip install lemonsync   
+$ /path/to/lemonstand_projects/bin/pip install lemonsync
+```
+Activate the `lemonstand_projects` environment:
+```
+$ cd ./lemonstand_projects/bin/source activate
+```
+Test LemonSync is installed:
+```
+$ lemonsync
+usage: lemonsync [-h] -c CONFIG [-r RESET]
 ```
 
+If you see the `usage` message, your environment has been correctly installed and you are ready to configure LemonSync.
 
-## Other installation options
-
-* [[Prebuilt executable]]. You can use this method if your Python (or SSL) environment is too old and can't be upgraded.
-* [[Build from source]]. This method allows you to customize your Python environment and upgrade the SSL used by Python.
+From here you are ready to [Configure Your Environment](Configuration) or return [Home](Home).

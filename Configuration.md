@@ -1,10 +1,51 @@
-**As of `Version 0.1.18` of Lemonsync now uses the "Editing" theme in LemonStand, not the "Active" theme.**
+_In order for_ `lemonsync` _to run correctly, you need to configure your environment. Here we will discuss the requirements for configuring your local environment._
 
-You need to create a configuration file, which can be named anything you like. However, naming the config file `lemonsync.cfg` (the default config name) will allow you to start LemonSync each time without defining the config file to look at. 
+There are a few steps to successfully configure your LemonSync environment:
+1. Download your stores theme locally
+2. Generate an API token for LemonSync to securely connect to your stores
+3. Setup a configuration file locally to tie everything together
 
-See below for an example which can be copied. Just be sure to change the values `api_key`, `api_access`, 
-`watch_dir` and `store_host`. In order to obtain your `api_key` and `api_access` token, you will need to login to your store backend, and under the `Integrations` tab is a section named `API`, where you can 
-generate a private API key for `LemonSync`.
+### Download Store Theme
+_In order to work on our theme locally, we need to have our theme available locally._
+
+* Go to your stores admin page
+  - ie. `YOUR_STORE.lemonstand.com/backend/cms/theme`
+* Select the appropriate theme and click export
+
+![Generate a new API key here](https://s3.amazonaws.com/ls-docs/lemonsync_export_theme.png)
+
+* A zip file will be downloaded by your browser
+* Extract the contents into the `lemonstand_projects` folder. See the example below
+
+```
++--- lemonstand_projects
+|   \--- downloaded_theme_1
+|       \--- pages, etc.
+|       *--- theme.yaml
+|   \--- downloaded_theme_2
+|       \--- pages, etc.
+|       *--- theme.yaml
+|   *--- lemonstand.cfg
+```
+* Notes
+  - The `theme.yaml` is important for lemonsync. Your local theme must have this file.
+  - `lemonstand.cfg` is the config file used by lemonsync. In it you will define which theme to sync.
+
+### Generate API Token
+
+_In order to establish a secure connection with your LemonStand Store, API key credentials provided by your Store must be added to your `lemonstand.cfg` configuration file. The following will show you how to generate an API key for your store._
+
+* The API keys can be generated in your Stores Admin Page
+  - ie. `YOUR_STORE.lemonstand.com/backend/system/api`
+* Generate a new API key in the Integrations > API section
+* Use the generated keys in your `lemonstand.cfg` configuration file.
+
+![Generate a new API key here](https://s3.amazonaws.com/ls-docs/lemonsync_api_key.png)
+
+### Setup Configuration File
+* Create a file called `lemonsync.cfg` in your `lemonstand_projects` folder.
+* Open the file in your favorite text editor.
+* Copy the following contents into `lemonsync.cfg`
 
 ```
 [api]
@@ -21,9 +62,10 @@ ignore_patterns = [ "*.tmp", "*.TMP", "*/.git*", "*.DS_Store", "*/node_modules/*
 store_host = YOUR_STORE.lemonstand.com
 ```
 
-## Notes
+* Paste the credentials for the API keys as found in the `Generate API Keys` section.
 
-### API Host
+
+##### API Host
 
 - `api_host` is the full URL of your store
 
@@ -32,18 +74,13 @@ Examples:
 1. `https://my-curios-shop.lemonstand.com` - if your store name is _my-curios-shop_ and does not use a custom domain.
 2. `https://my-curios-shop.ca` - if you have a custom domain and have SSL configured.
 
-### API key and token
-
-- `api_key` is the _Public Key_ portion of your LemonStand API key
-- `api_access` is the _API Token_ portion of your LemonStand API key 
-
 **Note: LemonSync will only modify the theme marked as the _editing theme_ for the user who owns this API key. You can put a theme into _editing_ mode by using the theme settings in the LemonStand backend.**
 
-### Watch Dir
+##### Watch Dir
 
 The `watch_dir` should point to your local theme folder, which should have the `theme.yaml` file in it.
 
-## All Settings
+##### All Settings
 
 * `api_host` [required]
    > Your full LemonStand domain
@@ -55,13 +92,13 @@ The `watch_dir` should point to your local theme folder, which should have the `
   > The _API Token_ of your LemonStand API key (also available in your store administration panel)
 
 * `watch_dir` [required]
-  > This is the directory that `LemonSync` will listen to changes on. 
+  > This is the directory that `LemonSync` will listen to changes on.
 
 * `file_patterns` [optional]
   > By default, `LemonSync` will listen to changes on all files, that are not specified in the `ignore_patterns` setting. Values need to be comma separated, and enclosed in square brackets.
 
 
-#### Examples
+##### Examples
 
    - Watch for changes only to `.js` and `.css` files.
 
@@ -69,7 +106,7 @@ The `watch_dir` should point to your local theme folder, which should have the `
       file_patterns = [ "*.js", "*.css" ]
       ```
 
-   - Watch for changes in specific directories. 
+   - Watch for changes in specific directories.
 
       ```
        file_patterns = [ "*/pages/*", "*/resources/*" ]

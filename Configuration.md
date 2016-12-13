@@ -1,6 +1,7 @@
 _In order for_ `lemonsync` _to run correctly, you need to configure your environment. Here we will discuss the requirements for configuring your local environment._
 
 There are a few steps to successfully configure your LemonSync environment:
+
 1. Download your stores theme locally
 2. Generate an API token for LemonSync to securely connect to your stores
 3. Setup a configuration file locally to tie everything together

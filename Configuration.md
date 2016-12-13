@@ -151,3 +151,5 @@ The `watch_dir` should point to your local theme folder, which should have the `
 
 * `store_host` [required]
   > The host name of your store.
+
+Once configured, you are ready to start [Using LemonSync](Usage) or return [Home](Home).

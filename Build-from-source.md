@@ -6,12 +6,6 @@ $ cd LemonSync
 $ python setup.py install   
 ```
 
-To upgrade your version of lemonsync:
-
-```
-$ [sudo] pip install lemonsync --upgrade
-```
-
 **There are some issues when compiling some of the needed dependencies with Xcode 5.1 on Mac OS 10.9.**
 To fix this you can upgrade Xcode command line tools to the latest version and install LemonSync by passing some extra arguments.
 
